@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from 'react';
-import { Copy } from 'lucide-react';
+import { Copy } from 'lucide-react/dist/esm/icons/copy';
 
 export default function BuyNow() {
   const [copied, setCopied] = useState(false);
