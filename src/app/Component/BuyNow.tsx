@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from 'react';
-import { Copy } from 'lucide-react';
+// Removed Lucide React import
 
 export default function BuyNow() {
   const [copied, setCopied] = useState(false);
@@ -35,9 +35,8 @@ export default function BuyNow() {
             />
             <button
               onClick={handleCopy}
-              className="px-2 py-1 sm:px-3 sm:py-2 bg-white border-2 border-pink-300 rounded-xl text-pink-600 font-bold hover:bg-pink-50 transition-all flex items-center gap-1 shadow-sm hover:shadow-md text-xs sm:text-base"
+              className="px-2 py-1 sm:px-3 sm:py-2 bg-white border-2 border-pink-300 rounded-xl text-pink-600 font-bold hover:bg-pink-50 transition-all shadow-sm hover:shadow-md text-xs sm:text-base"
             >
-              <Copy size={16} />
               {copied ? 'Copied!' : 'Copy'}
             </button>
           </div>
